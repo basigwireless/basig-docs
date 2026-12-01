@@ -19,7 +19,7 @@ Papers presented at IEEE and international conferences, most recent first.
   *International Conference on COMmunication Systems and NETworks (COMSNETS 2027)*
 
 - **A 3GPP Release-18 End-to-End Simulator for 5G-Advanced Networks**  
-  Rishit, B. S.; Boddu, S.; **Chandhar, P.**; Shivani, N.  
+  Rishit, B. S.; Boddu, S.; Shivani, N.; **Chandhar, P.**  
   *International Conference on COMmunication Systems and NETworks (COMSNETS 2027)*
 
 ## 2026 { #2026 }
