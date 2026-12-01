@@ -18,6 +18,10 @@ Papers presented at IEEE and international conferences, most recent first.
   Kilaru, A.; Pattabiram, P.; Boddu, S.; Savithri, P. V.; **Chandhar, P.**  
   *International Conference on COMmunication Systems and NETworks (COMSNETS 2027)*
 
+- **A 3GPP Release-18 End-to-End Simulator for 5G-Advanced Networks**  
+  Rishit, B. S.; Boddu, S.; **Chandhar, P.**; Shivani, N.  
+  *International Conference on COMmunication Systems and NETworks (COMSNETS 2027)*
+
 ## 2026 { #2026 }
 
 - **[Phase-Interferometry Based Direction-of-Arrival Estimation Using Coherent Software Defined Radios](https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=NL_MEEsAAAAJ&sortby=pubdate&citation_for_view=NL_MEEsAAAAJ:WA5NYHcadZ8C)**  
