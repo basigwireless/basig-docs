@@ -3,10 +3,20 @@
 Papers presented at IEEE and international conferences, most recent first.
 
 <div class="bw-yearnav" markdown>
-[2026](#2026) [2023](#2023) [2022](#2022) [2021](#2021) [2020](#2020) [2018](#2018) [2017](#2017) [2016](#2016) [2014](#2014) [2013](#2013) [2012](#2012) [2011](#2011) [2009](#2009)
+[2027](#2027) [2026](#2026) [2023](#2023) [2022](#2022) [2021](#2021) [2020](#2020) [2018](#2018) [2017](#2017) [2016](#2016) [2014](#2014) [2013](#2013) [2012](#2012) [2011](#2011) [2009](#2009)
 </div>
 
 <div class="bw-talks bw-pubs" markdown>
+
+## 2027 { #2027 }
+
+- **Application Aware PHY-MAC Analysis in a 5G-SA Network**  
+  Kilaru, A.; Pattabiram, P.; Boddu, S.; Savithri, P. V.; **Chandhar, P.**  
+  *International Conference on COMmunication Systems and NETworks (COMSNETS 2027)*
+
+- **Towards RF-Based Cognitive Traffic Monitoring in 5G Cellular Networks**  
+  Kilaru, A.; Pattabiram, P.; Boddu, S.; Savithri, P. V.; **Chandhar, P.**  
+  *International Conference on COMmunication Systems and NETworks (COMSNETS 2027)*
 
 ## 2026 { #2026 }
 
