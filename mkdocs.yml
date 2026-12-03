@@ -54,6 +54,18 @@ extra_css:
 
 nav:
   - Home: index.md
+  - Products:
+      - Products-Overview: products/index.md
+      - 5Nines Radio (5G Testbed): products/5-nines-radio.md
+      - 5Nines Core: products/5Nines Core.md
+      - BaSig5G: products/basig5g.md
+      - Deep Radio: products/deep-radio.md
+      - Wi-Guy: products/wi-guy.md
+      - GeoSig: geosig/index.md
+      - Loiter (5G Drone): products/loiter.md
+      - IoT Security Testbed: products/iot-security-testbed.md
+      - 5NR-NSMEC: products/5nr-nsmec.md
+      - 5G Enabled E-Vehicle: products/5g-ev.md
   - Research:
       - Research-Overview: research/index.md
       - Research Areas:
@@ -63,66 +75,38 @@ nav:
           - Deep Learning for Wireless: research/areas/dl-wireless.md
           - Spectrum Management: research/areas/spectrum-management.md
           - IoT Security: research/areas/iot-security.md
-
-      
-  - Products:
-      - Products-Overview: products/index.md
-      - 5Nines Radio (5G Testbed): products/5-nines-radio.md
-      - 5Nines Core: products/5Nines Core.md
-      - BaSig5G: products/basig5g.md
-      - Deep Radio: products/deep-radio.md
-      - Wi-Guy: products/wi-guy.md
-      - Loiter (5G Drone): products/loiter.md
-      - IoT Security Testbed: products/iot-security-testbed.md
-      - 5NR-NSMEC: products/5nr-nsmec.md
-      - 5G Enabled E-Vehicle: products/5g-ev.md
-
-  - Workshops:
-      - Workshops-Overview: workshops/index.md
-      - Deep Learning for Wireless: workshops/dl-wireless.md
-      - 5G Hands-On: workshops/5g-hands-on.md
-
   - Publications:
       - Publications-Overview: publications/index.md
       - Books: publications/books-publications.md
       - Journal Publications: publications/journal-publications.md
       - Conference Publications: publications/conference-publications.md
       - Patents & More: publications/patents-and-more.md
-
-  - GeoSig: geosig/index.md
-  - Chandhar Research Press:
-      - Chandhar Research Press-Overview: press/index.md
-      - Journals:
-        - JEWS: press/jews.md
-      - Books:
-        - LTE Hands-On: press/lte-hands-on.md
-        - 5G NR Hands-On: press/5g-nr-hands-on.md
-        - YESDR - Your Extensible Software-Defined Radio: press/yesdr-hands-on.md
-        - Deep Radio - Hands-On Wireless AI: press/deep-radio-hands-on.md
-      - Standards & Specifications:
-        - YesDR Standard: press/yesdr.md
-     
-
+      - Chandhar Research Press:
+          - Press-Overview: press/index.md
+          - JEWS Journal: press/jews.md
+          - LTE Hands-On: press/lte-hands-on.md
+          - 5G NR Hands-On: press/5g-nr-hands-on.md
+          - YESDR - Your Extensible Software-Defined Radio: press/yesdr-hands-on.md
+          - Deep Radio - Hands-On Wireless AI: press/deep-radio-hands-on.md
+          - YESDR Standard: press/yesdr.md
+  - Workshops:
+      - Workshops-Overview: workshops/index.md
+      - Deep Learning for Wireless: workshops/dl-wireless.md
+      - 5G Hands-On: workshops/5g-hands-on.md
   - Internships:
       - Internships-Overview: internships/index.md
       - Past & Current Interns: internships/past-current.md
       - Visiting Scholars: internships/visiting-scholars.md
-      
-
-  - Talks:
-      - Talks-Overview: talks/index.md
-      - Invited Talks: talks/talks.md
-      - Conference Tutorials: talks/tutorials.md
-      - Workshops: talks/workshops.md
- 
-  - About Us: 
-    - About Us: about/company.md
-    - Contact Us: about/contact.md
-  #- Gallery: more/gallery.md
-  #- Links: more/links.md
-  #- Saro Farms: more/saro farms.md
-  #- CRFO: more/crfo.md
-
+  - News:
+      - news/index.md
+  - About Us:
+      - About Us: about/company.md
+      - Talks:
+          - Talks-Overview: talks/index.md
+          - Invited Talks: talks/talks.md
+          - Conference Tutorials: talks/tutorials.md
+          - Workshops: talks/workshops.md
+      - Contact Us: about/contact.md
 
 markdown_extensions:
   - admonition
@@ -143,10 +127,19 @@ markdown_extensions:
 
 plugins:
   - search
+  - blog:
+      blog_dir: news
+      blog_toc: true
+      post_date_format: medium
+      post_url_format: "{date}/{slug}"
+      archive_name: Archive
+      categories_name: Categories
+      pagination_per_page: 10
 
 hooks:
   - hooks/cachebust.py
   - hooks/talks.py
+  - hooks/news.py
   - hooks/internships.py
   - hooks/publications.py
 

@@ -32,6 +32,17 @@ hide:
 </div>
 </section>
 
+<section class="bw-section bw-news" markdown>
+<div class="bw-section__head bw-reveal" markdown>
+<p class="bw-kicker">What's new</p>
+<h2 class="bw-h2">Latest News</h2>
+</div>
+<div class="bw-reveal" markdown>
+<!-- news:latest -->
+</div>
+<a class="bw-link" href="news/">View all news :material-arrow-right:</a>
+</section>
+
 <section class="bw-section bw-about" markdown>
 <div class="bw-about__text bw-reveal" markdown>
 <p class="bw-kicker">About us</p>
