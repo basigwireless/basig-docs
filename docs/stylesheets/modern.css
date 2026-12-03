@@ -1086,3 +1086,9 @@ body.bw-scrolled .md-header {
 /* Keep room for the admonition icon (title padding was overridden above) */
 .md-typeset .admonition > .admonition-title,
 .md-typeset details > summary { padding-left: 2.2rem !important; }
+
+/* News post: member logos */
+.md-typeset .bw-news-logos { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; margin: 1rem 0 1.5rem; }
+.md-typeset .bw-news-logos p { display: contents; }
+.md-typeset .bw-news-logos a { display: flex; align-items: center; justify-content: center; background: #fff; border: 1px solid var(--md-default-fg-color--lightest); border-radius: 12px; padding: .8rem 1.2rem; height: 84px; flex: 1 1 160px; }
+.md-typeset .bw-news-logos img { max-height: 56px; max-width: 100%; object-fit: contain; }
