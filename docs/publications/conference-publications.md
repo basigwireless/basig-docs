@@ -12,15 +12,15 @@ Papers presented at IEEE and international conferences, most recent first.
 
 - **Application Aware PHY-MAC Analysis in a 5G-SA Network**  
   Kilaru, A.; Pattabiram, P.; Boddu, S.; Savithri, P. V.; **Chandhar, P.**  
-  *International Conference on COMmunication Systems and NETworks (COMSNETS 2027)*
+  *International Conference on COMmunication Systems and NETworks (COMSNETS 2027)*, 05–09 Jan. 2027
 
 - **Towards RF-Based Cognitive Traffic Monitoring in 5G Cellular Networks**  
   Kilaru, A.; Pattabiram, P.; Boddu, S.; Savithri, P. V.; **Chandhar, P.**  
-  *International Conference on COMmunication Systems and NETworks (COMSNETS 2027)*
+  *International Conference on COMmunication Systems and NETworks (COMSNETS 2027)*, 05–09 Jan. 2027
 
 - **A 3GPP Release-18 End-to-End Simulator for 5G-Advanced Networks**  
   Rishit, B. S.; Boddu, S.; Shivani, N.; **Chandhar, P.**  
-  *International Conference on COMmunication Systems and NETworks (COMSNETS 2027)*
+  *International Conference on COMmunication Systems and NETworks (COMSNETS 2027)*, 05–09 Jan. 2027
 
 ## 2026 { #2026 }
 
