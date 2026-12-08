@@ -133,7 +133,7 @@ Click on images to view larger.
 
 ![Demo](images/deep-radio-unit.webp){data-caption="Deep Radio radio unit"}
 ![Demo](images/deepradio1.jpeg){data-caption="Deep Radio at KL University, Hyderabad"}
-![Demo](images/deepradio2.jpg){data-caption="Deep Radio at KL University, Hyderabad"}
+![Demo](images/deep-radio-spectrum.webp){data-caption="Deep Radio station showing a live spectrum and waterfall at 955 MHz"}
 
 ---
 ## Videos
