@@ -22,6 +22,10 @@ Papers presented at IEEE and international conferences, most recent first.
   Rishit, B. S.; Boddu, S.; Shivani, N.; **Chandhar, P.**  
   *International Conference on COMmunication Systems and NETworks (COMSNETS 2027)*, 05–09 Jan. 2027
 
+- **A Low-Cost FPGA-Based Testbed for O-RAN 7.2x Research**  
+  Rishit, B. S.; Boddu, S.; **Chandhar, P.**  
+  *International Conference on COMmunication Systems and NETworks (COMSNETS 2027)*, 05–09 Jan. 2027
+
 ## 2026 { #2026 }
 
 - **[Phase-Interferometry Based Direction-of-Arrival Estimation Using Coherent Software Defined Radios](https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=NL_MEEsAAAAJ&sortby=pubdate&citation_for_view=NL_MEEsAAAAJ:WA5NYHcadZ8C)**  
