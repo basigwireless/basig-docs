@@ -6,6 +6,9 @@ Deep Radio is an SDR based platform, designed:
 - To process real-time signals
 - To develop applications of deep learning in wireless domain
 
+!!! tip "Documentation"
+    Setup guides, the 15 lab experiments and troubleshooting are on the **[Deep Radio Documentation](https://deepradio.basigwireless.com/)** site.
+
 
 
 # Technical Specifications
@@ -43,7 +46,7 @@ Deep Radio is an SDR based platform, designed:
   <tr>
     <td>Frequency Range</td>
     <td>50 MHz - 6 GHz</td>
-    <td>50 MHz - 1700 MHz</td>
+    <td>50 MHz - 1.76 GHz</td>
     <td>50 MHz - 6 GHz</td>
     <td>50 MHz - 6 GHz</td>
   </tr>
@@ -53,7 +56,7 @@ Deep Radio is an SDR based platform, designed:
     <td>50 feet in LoS conditions</td>
     <td>-</td>
     <td>50 feet in LoS conditions</td>
-    <td>-</td>
+    <td>50 feet in LoS conditions</td>
   </tr>
 
   <tr>
@@ -75,17 +78,17 @@ Deep Radio is an SDR based platform, designed:
   <tr>
     <td>Capability</td>
     <td>Transmission + Reception</td>
-    <td>Reception</td>
+    <td>Reception only</td>
     <td>Transmission + Reception</td>
-    <td>Reception</td>
+    <td>Transmission + Reception</td>
   </tr>
 
   <tr>
     <td>Programming Language & Tools</td>
-    <td>Python, C, GNU Radio</td>
-    <td>Python, C, GNU Radio</td>
-    <td>Python, C, GNU Radio</td>
-    <td>Python, C, GNU Radio</td>
+    <td>Python, C, Deep Radio Forge</td>
+    <td>Python, C, Deep Radio Forge</td>
+    <td>Python, C, Deep Radio Forge</td>
+    <td>Python, C, Deep Radio Forge</td>
   </tr>
 </table>
 
@@ -108,7 +111,7 @@ Deep Radio is an SDR based platform, designed:
 - Live AM and FM transmission and reception
 - Jammer for Cellular and WiFi Channels
 - Energy detection-based spectrum sensing
-- Spectrum analysis from 100MHz to 6GHz
+- Spectrum analysis from 50 MHz to 6 GHz
 - ML based Spectrum activity Prediction
 - ML-DL based Modulation Classification(BPSK,QPSK,GMSK,16QAM,64QAM,etc.)
 - 5G Signal Generation and Transmission
@@ -128,6 +131,7 @@ QPSK Modulation and Channel Coding</h2>
 Click on images to view larger.
 
 
+![Demo](images/deep-radio-unit.webp){data-caption="Deep Radio radio unit"}
 ![Demo](images/deepradio1.jpeg){data-caption="Deep Radio at KL University, Hyderabad"}
 ![Demo](images/deepradio2.jpg){data-caption="Deep Radio at KL University, Hyderabad"}
 
