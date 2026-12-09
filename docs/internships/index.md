@@ -28,9 +28,7 @@ Internship positions are available for UG and PG students in Wireless Communicat
 
 ## Explore
 
-<div class="bw-grid bw-grid--talks" markdown>
-
-<a class="bw-card" href="ugpgprojects/"><span class="bw-card__icon">:material-school:</span><strong>UG & PG Projects</strong><span class="bw-card__desc"><!-- interns:count:projects --> student projects at collaborating institutes.</span><span class="bw-card__more">View projects :material-arrow-right:</span></a>
+<div class="bw-grid bw-grid--talks bw-grid--two" markdown>
 
 <a class="bw-card" href="past-current/"><span class="bw-card__icon">:material-account-group:</span><strong>Past & Current Interns</strong><span class="bw-card__desc"><!-- interns:count:interns --> interns, by year and project.</span><span class="bw-card__more">View interns :material-arrow-right:</span></a>
 
