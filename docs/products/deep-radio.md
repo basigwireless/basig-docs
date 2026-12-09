@@ -85,10 +85,10 @@ Deep Radio is an SDR based platform, designed:
 
   <tr>
     <td>Programming Language & Tools</td>
-    <td>Python, C, Deep Radio Forge</td>
-    <td>Python, C, Deep Radio Forge</td>
-    <td>Python, C, Deep Radio Forge</td>
-    <td>Python, C, Deep Radio Forge</td>
+    <td>Python, C, YESDR Studio</td>
+    <td>Python, C, YESDR Studio</td>
+    <td>Python, C, YESDR Studio</td>
+    <td>Python, C, YESDR Studio</td>
   </tr>
 </table>
 
