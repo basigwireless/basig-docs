@@ -8,7 +8,7 @@ For students, faculty, researchers and industry professionals. Participants work
 
 <a class="bw-product" href="5g-hands-on/"><span class="bw-product__media"><img src="../products/thumbs/5nines-radio.jpg" alt="5G testbed used in the workshop" loading="lazy"></span><span class="bw-product__body"><span class="bw-product__tag">3–5 days · Hands-on</span><strong>5G Hands‑On</strong><span class="bw-product__desc">A practical, end‑to‑end workshop on 5G networks covering RAN, Core, network slicing, MEC and real testbeds.</span><span class="bw-card__more">Workshop details :material-arrow-right:</span></span></a>
 
-<a class="bw-product" href="dl-wireless/"><span class="bw-product__media"><img src="../products/thumbs/deep-radio.jpg" alt="Deep Radio platform used in the workshop" loading="lazy"></span><span class="bw-product__body"><span class="bw-product__tag">3–5 days · Lab-oriented</span><strong>Deep Learning for Wireless</strong><span class="bw-product__desc">An intensive hands‑on programme applying machine learning and deep learning to wireless communication systems.</span><span class="bw-card__more">Workshop details :material-arrow-right:</span></span></a>
+<a class="bw-product" href="dl-wireless/"><span class="bw-product__media"><img src="../products/thumbs/deep-radio.jpg" alt="Deep Radio® platform used in the workshop" loading="lazy"></span><span class="bw-product__body"><span class="bw-product__tag">3–5 days · Lab-oriented</span><strong>Deep Learning for Wireless</strong><span class="bw-product__desc">An intensive hands‑on programme applying machine learning and deep learning to wireless communication systems.</span><span class="bw-card__more">Workshop details :material-arrow-right:</span></span></a>
 
 </div>
 

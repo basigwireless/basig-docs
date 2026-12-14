@@ -56,10 +56,10 @@ nav:
   - Home: index.md
   - Products:
       - Products-Overview: products/index.md
-      - 5Nines Radio (5G Testbed): products/5-nines-radio.md
+      - 5Nines Radio® (5G Testbed): products/5-nines-radio.md
       - 5Nines Core: products/5Nines Core.md
       - BaSig5G: products/basig5g.md
-      - Deep Radio: products/deep-radio.md
+      - Deep Radio®: products/deep-radio.md
       - Wi-Guy: products/wi-guy.md
       - GeoSig: geosig/index.md
       - Loiter (5G Drone): products/loiter.md
@@ -87,7 +87,7 @@ nav:
           - LTE Hands-On: press/lte-hands-on.md
           - 5G NR Hands-On: press/5g-nr-hands-on.md
           - YESDR - Your Extensible Software-Defined Radio: press/yesdr-hands-on.md
-          - Deep Radio - Hands-On Wireless AI: press/deep-radio-hands-on.md
+          - Deep Radio® - Hands-On Wireless AI: press/deep-radio-hands-on.md
           - YESDR Standard: press/yesdr.md
   - Workshops:
       - Workshops-Overview: workshops/index.md

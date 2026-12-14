@@ -1,13 +1,13 @@
-# Deep Radio
+# Deep Radio<sup>®</sup>
 
-Deep Radio is an SDR based platform, designed:
+Deep Radio<sup>®</sup> is an SDR based platform, designed:
 
 - To teach and learn the fundamentals of signal processing and wireless communications
 - To process real-time signals
 - To develop applications of deep learning in wireless domain
 
 !!! tip "Documentation"
-    Setup guides, the 15 lab experiments and troubleshooting are on the **[Deep Radio Documentation](https://deepradio.basigwireless.com/)** site.
+    Setup guides, the 15 lab experiments and troubleshooting are on the **[Deep Radio<sup>®</sup> Documentation](https://deepradio.basigwireless.com/)** site.
 
 
 
@@ -16,8 +16,8 @@ Deep Radio is an SDR based platform, designed:
 <table>
   <tr>
     <th rowspan="2">Feature</th>
-    <th colspan="2">DeepRadio</th>
-    <th colspan="2">DeepRadio Pro</th>
+    <th colspan="2">DeepRadio<sup>®</sup></th>
+    <th colspan="2">DeepRadio<sup>®</sup> Pro</th>
   </tr>
 
   <tr>
@@ -85,16 +85,16 @@ Deep Radio is an SDR based platform, designed:
 
   <tr>
     <td>Programming Language & Tools</td>
-    <td>Python, C, Deep Radio Forge</td>
-    <td>Python, C, Deep Radio Forge</td>
-    <td>Python, C, Deep Radio Forge</td>
-    <td>Python, C, Deep Radio Forge</td>
+    <td>Python, C, Deep Radio<sup>®</sup> Forge</td>
+    <td>Python, C, Deep Radio<sup>®</sup> Forge</td>
+    <td>Python, C, Deep Radio<sup>®</sup> Forge</td>
+    <td>Python, C, Deep Radio<sup>®</sup> Forge</td>
   </tr>
 </table>
 
 
 ---
-<h2 class="features">Deep Radio Capabilities</h2>
+<h2 class="features">Deep Radio<sup>®</sup> Capabilities</h2>
 ![](images/Deep%20Radio(3).png)
 
 ---
@@ -124,16 +124,16 @@ QPSK Modulation and Channel Coding</h2>
 ---
 ## Demos:
 
-##### [Click here to view Modulation Classification Using Deep Radio](deep_radio_phase2_training_pipeline.html)
+##### [Click here to view Modulation Classification Using Deep Radio<sup>®</sup>](deep_radio_phase2_training_pipeline.html)
 ---
 
 ## Product
 Click on images to view larger.
 
 
-![Demo](images/deep-radio-unit.webp){data-caption="Deep Radio radio unit"}
-![Demo](images/deepradio1.jpeg){data-caption="Deep Radio at KL University, Hyderabad"}
-![Demo](images/deep-radio-spectrum.webp){data-caption="Deep Radio station showing a live spectrum and waterfall at 955 MHz"}
+![Demo](images/deep-radio-unit.webp){data-caption="Deep Radio® radio unit"}
+![Demo](images/deepradio1.jpeg){data-caption="Deep Radio® at KL University, Hyderabad"}
+![Demo](images/deep-radio-spectrum.webp){data-caption="Deep Radio® station showing a live spectrum and waterfall at 955 MHz"}
 
 ---
 ## Videos
@@ -151,10 +151,10 @@ Click on images to view larger.
 
 <!-- ---
 
-## Deep Radio – Gallery
+## Deep Radio<sup>®</sup> – Gallery
 
-![Deep Radio Setup](./Deepradio/img1.jpg){.gallery}
-![Deep Radio Experiment](./Deepradio/img2.jpg){.gallery}
+![Deep Radio® Setup](./Deepradio/img1.jpg){.gallery}
+![Deep Radio® Experiment](./Deepradio/img2.jpg){.gallery}
 ![Signal Processing Lab](./Deepradio/img3.jpg){.gallery}
 
 
@@ -162,7 +162,7 @@ Click on images to view larger.
 # Outcomes
 ## Undergraduate/Postgraduate Laboratory Experiments
 
-Deep Radio supports hands-on laboratory experiments for the following courses:
+Deep Radio<sup>®</sup> supports hands-on laboratory experiments for the following courses:
 
 - Digital Signal Processing (DSP)
 - Analog Communications
@@ -172,7 +172,7 @@ Deep Radio supports hands-on laboratory experiments for the following courses:
 
 ## Undergraduate/Postgraduate Thesis Projects
 
-Deep Radio serves as an ideal platform for:
+Deep Radio<sup>®</sup> serves as an ideal platform for:
 
 - B.E./B.Tech Final Year Projects
 - M.E./M.Tech Dissertation Projects

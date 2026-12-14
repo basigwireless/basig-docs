@@ -6,7 +6,7 @@ Our work is published in IEEE journals and international conferences, alongside 
 
 <div class="bw-books bw-books--compact" markdown>
 
-<a class="bw-book" href="../press/deep-radio-hands-on/"><img src="covers/deep-radio.jpg" alt="Deep Radio: Hands-On Wireless AI"><span class="bw-book__body"><strong>Deep Radio: Hands‑On Wireless AI</strong><span>2026</span></span></a>
+<a class="bw-book" href="../press/deep-radio-hands-on/"><img src="covers/deep-radio.jpg" alt="Deep Radio®: Hands-On Wireless AI"><span class="bw-book__body"><strong>Deep Radio<sup>®</sup>: Hands‑On Wireless AI</strong><span>2026</span></span></a>
 
 <a class="bw-book" href="../press/yesdr-hands-on/"><img src="covers/yesdr.jpg" alt="YESDR: Your Extensible Software Defined Radio"><span class="bw-book__body"><strong>YESDR: Your Extensible Software Defined Radio</strong><span>2026</span></span></a>
 

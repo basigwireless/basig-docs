@@ -30,10 +30,10 @@ A peer‑reviewed journal focusing on cutting‑edge research in wireless commun
 <div class="bw-books" markdown>
 
 <div class="bw-book" markdown>
-![Deep Radio: Hands-On Wireless AI](../publications/covers/deep-radio.jpg)
+![Deep Radio®: Hands-On Wireless AI](../publications/covers/deep-radio.jpg)
 
 <div class="bw-book__body" markdown>
-### Deep Radio: Hands‑On Wireless AI
+### Deep Radio<sup>®</sup>: Hands‑On Wireless AI
 
 A practical laboratory guide to AI-driven wireless communication: signal intelligence, spectrum analytics, machine learning, deep learning and real-time SDR experimentation.
 

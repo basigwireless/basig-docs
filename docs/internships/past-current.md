@@ -109,7 +109,7 @@ Students from universities across India who have worked with BaSig Wireless on r
     - Vikram Pai <span class="bw-inst">Goa College of Engineering, Goa</span> *June – July 2019*
     - Benhur Silva <span class="bw-inst">Goa College of Engineering, Goa</span> *June – July 2019*
 
-- **Deep Radio GUI Development**
+- **Deep Radio<sup>®</sup> GUI Development**
 
     - Aditya Gaitonde <span class="bw-inst">Goa College of Engineering, Goa</span> *Dec 2019*
     - Pritesh Naik <span class="bw-inst">Goa College of Engineering, Goa</span> *Dec 2019*

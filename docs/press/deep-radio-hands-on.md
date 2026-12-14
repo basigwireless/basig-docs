@@ -1,6 +1,6 @@
-# Deep Radio: Hands-On Wireless AI
+# Deep Radio<sup>®</sup>: Hands-On Wireless AI
 
-![Deep Radio: Hands-On Wireless AI](Deep-Radio-Book-Cover.png)
+![Deep Radio®: Hands-On Wireless AI](Deep-Radio-Book-Cover.png)
 
 
 
