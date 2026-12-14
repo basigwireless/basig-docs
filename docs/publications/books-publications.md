@@ -5,10 +5,10 @@ Hands-on books on wireless systems, published by Chandhar Research Press.
 <div class="bw-books" markdown>
 
 <div class="bw-book" markdown>
-![Deep Radio: Hands-On Wireless AI](covers/deep-radio.jpg)
+![Deep Radio®: Hands-On Wireless AI](covers/deep-radio.jpg)
 
 <div class="bw-book__body" markdown>
-### Deep Radio: Hands-On Wireless AI
+### Deep Radio<sup>®</sup>: Hands-On Wireless AI
 
 Prabhu Chandhar  
 Chandhar Research Press, 2026  

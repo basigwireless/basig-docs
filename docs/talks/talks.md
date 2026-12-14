@@ -16,7 +16,7 @@ Invited talks, guest lectures and faculty development sessions delivered at univ
 
 ## 2025 { #2025 }
 
-- **Hands-On: To study a communication system using Deep Radio**  
+- **Hands-On: To study a communication system using Deep Radio<sup>®</sup>**  
   Faculty Development Program on 6G Technologies, EGS Pillay Engineering College, Nagapattinam  
   *12 December 2025*
 
@@ -190,7 +190,7 @@ Invited talks, guest lectures and faculty development sessions delivered at univ
   AICTE Sponsored National Level Short Term Training Programme: Energy Efficient Techniques for 5G Wireless Communications, PICT, Pune, Maharashtra, India  
   *7 December 2020*
 
-- **Demonstration of 5G Waveforms and Channel Coding using Deep Radio**  
+- **Demonstration of 5G Waveforms and Channel Coding using Deep Radio<sup>®</sup>**  
   AICTE Training & Learning (ATAL) Academy Online Faculty Development Programme: Towards 5G Communications & Beyond with IoT, Machine Learning, Goa College of Engineering, Goa, India  
   *27 November 2020*
 

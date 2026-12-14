@@ -1,32 +1,32 @@
 # 5Nines Radio<sup>®</sup> – 5G Testbed
 
 !!! info "Why the name Five‑Nines Radio?"
-    **5Nines Radio** refers to a 5G radio communication system designed
+    **5Nines Radio<sup>®</sup>** refers to a 5G radio communication system designed
     to achieve a high level of reliability and availability, often measured
     as **“five nines” (99.999% uptime)**. The main objective is to engineer the radio system to maintain
     connectivity and communication capabilities with minimal downtime,
     ensuring reliable operation even in challenging environments or adverse conditions.
 
 
-**5Nines Radio** is a high-reliability 5G testbed platform designed to build, test, and validate URLLC, eMBB, and massive M2M communication scenarios with end-to-end control across radio, core, and edge networks.
+**5Nines Radio<sup>®</sup>** is a high-reliability 5G testbed platform designed to build, test, and validate URLLC, eMBB, and massive M2M communication scenarios with end-to-end control across radio, core, and edge networks.
 
 
 
 
-<h2 class="features">5Nines Radio Architecture</h2> There are two operating modes of 5Nines Radio:
+<h2 class="features">5Nines Radio<sup>®</sup> Architecture</h2> There are two operating modes of 5Nines Radio<sup>®</sup>:
 
-- 5Nines Radio – 5G Non-Stand Alone (NSA) mode
-- 5Nines Radio – 5G Stand Alone (SA) mode
+- 5Nines Radio<sup>®</sup> – 5G Non-Stand Alone (NSA) mode
+- 5Nines Radio<sup>®</sup> – 5G Stand Alone (SA) mode
 
 In NSA mode, to establish a connection with a 5G Smartphone, one requires a 4G base station (i.e. eNB), a 5G base station (i.e. gNB), and a 4G core network (CN), i.e. evolved packet core (EPC). All control-plane traffic is handled by the eNB whereas the user-plane traffic is handled by both eNB and gNB. In contrast, SA architecture eliminates LTE dependency, with the gNB managing both control and user planes in conjunction with the 5G Core (5GC).
 
 
 
-<h2 class="features">Table 1. Components of 5Nines Radio</h2>
+<h2 class="features">Table 1. Components of 5Nines Radio<sup>®</sup></h2>
 
 | Components | Specifications |
 |-----------|----------------|
-| Components | CN Emulator<br>eNB Emulator<br>gNB Emulator<br>eNB/gNB Transceiver – Sub‑6 GHz<br>5G IoT Bridge<br>5G Smartphone<br>Portable Spectrum Analyzer<br>5Nines Radio Android App<br>Programmed SIM cards |
+| Components | CN Emulator<br>eNB Emulator<br>gNB Emulator<br>eNB/gNB Transceiver – Sub‑6 GHz<br>5G IoT Bridge<br>5G Smartphone<br>Portable Spectrum Analyzer<br>5Nines Radio<sup>®</sup> Android App<br>Programmed SIM cards |
 | CN, gNB, eNB Emulator Hardware | I5/I7/I9 Processor, 1 TB HDD, 16 GB RAM |
 | Protocol Stack | NSA: EPC, gNB, eNB: 3GPP Rel. 15<br>SA: 5G Core, gNB: 3GPP Rel. 17 |
 | eNB Bandwidth | 5, 10, and 20 MHz |
@@ -36,7 +36,7 @@ In NSA mode, to establish a connection with a 5G Smartphone, one requires a 4G b
 | MIMO Support | 1x1 (eNB), 2x2 (gNB) |
 
 
-## 5Nines Radio Configurations
+## 5Nines Radio<sup>®</sup> Configurations
 
 - **NSA Full:** *CPUs:* 3 (5G Core, gNB, eNB), *SDR Units:* 2, *Smartphones:* 2, *IoT Bridge*, *Portable Spectrum Analyzer*, *Architecture Support:* 5G NSA and SA
 - **SA Standard:** *CPUs:* 2 (5G Core, gNB), *SDR Units:* 1, *Smartphones:* 1, *IoT Bridge*, *Portable Spectrum Analyzer*, *Architecture Support:* 5G SA
@@ -68,14 +68,14 @@ In NSA mode, to establish a connection with a 5G Smartphone, one requires a 4G b
 <h2 class="features">Features</h2>
 
 
-The main features of 5Nines Radio are as follows.
+The main features of 5Nines Radio<sup>®</sup> are as follows.
 
 - Affordable for academic institutions
 - User-friendly handling for faculty members and students
 - Highly scalable
 - Assured long-term technical and research support
 
-Moreover, the 5Nines Radio is designed to support:
+Moreover, the 5Nines Radio<sup>®</sup> is designed to support:
 
 - Industry-relevant experiments
 - 5G protocol testing
@@ -122,17 +122,17 @@ Moreover, the 5Nines Radio is designed to support:
 ## Product
 Click on images to view larger.
 
-![Demo](images/5nines1.jpg){data-caption="5Nines Radio Infrastructure at KL University, Hyderabad"}
-![Demo](images/5nines2.jpg){data-caption="5Nines Radio Infrastructure at KL University, Hyderabad"}
-![Demo](images/5nines20.jpeg){data-caption="5Nines Radio Infrastructure at Mahindra University, Hyderabad"}
-![Demo](images/5nines18.jpeg){data-caption="5Nines Radio Infrastructure at KL University, Vijayawada"}
-![Demo](images/5nines19.jpeg){data-caption="5Nines Radio Infrastructure at KL University, Vijayawada"}
-![Demo](images/coregif.gif){data-caption="5Nines Radio - 5G Core"}
-![Demo](images/gnb_phy.gif){data-caption="5Nines Radio - gNB PHY Layer"}
-![Demo](images/gnb_phyla.gif){data-caption="5Nines Radio - gNB Link Adaptation"}
-![Demo](images/gnbanalysisgif.gif){data-caption="5Nines Radio - gNB PHY-MAC-RLC-PDCP Analysis"}
-![Demo](images/spectrum_tdd.gif){data-caption="5Nines Radio - Spectrum Activity with TDD 40 MHz Bandwidth"}
-![Demo](images/spectrum_fdd.gif){data-caption="5Nines Radio - Spectrum Activity with FDD 20 MHz Bandwidth"}
+![Demo](images/5nines1.jpg){data-caption="5Nines Radio® Infrastructure at KL University, Hyderabad"}
+![Demo](images/5nines2.jpg){data-caption="5Nines Radio® Infrastructure at KL University, Hyderabad"}
+![Demo](images/5nines20.jpeg){data-caption="5Nines Radio® Infrastructure at Mahindra University, Hyderabad"}
+![Demo](images/5nines18.jpeg){data-caption="5Nines Radio® Infrastructure at KL University, Vijayawada"}
+![Demo](images/5nines19.jpeg){data-caption="5Nines Radio® Infrastructure at KL University, Vijayawada"}
+![Demo](images/coregif.gif){data-caption="5Nines Radio® - 5G Core"}
+![Demo](images/gnb_phy.gif){data-caption="5Nines Radio® - gNB PHY Layer"}
+![Demo](images/gnb_phyla.gif){data-caption="5Nines Radio® - gNB Link Adaptation"}
+![Demo](images/gnbanalysisgif.gif){data-caption="5Nines Radio® - gNB PHY-MAC-RLC-PDCP Analysis"}
+![Demo](images/spectrum_tdd.gif){data-caption="5Nines Radio® - Spectrum Activity with TDD 40 MHz Bandwidth"}
+![Demo](images/spectrum_fdd.gif){data-caption="5Nines Radio® - Spectrum Activity with FDD 20 MHz Bandwidth"}
 
 ---
 

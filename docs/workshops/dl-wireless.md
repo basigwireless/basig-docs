@@ -30,7 +30,7 @@
 ## Platforms Used
 
 - SDR‑based testbeds
-- [Deep Radio](../products/deep-radio.md) framework
+- [Deep Radio<sup>®</sup>](../products/deep-radio.md) framework
 - Python‑based ML pipelines
 
 <div class="bw-buybox" markdown>
