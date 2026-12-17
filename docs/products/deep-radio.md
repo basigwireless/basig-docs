@@ -3,11 +3,11 @@
 Deep Radio<sup>®</sup> is an SDR based platform, designed:
 
 - To teach and learn the fundamentals of signal processing and wireless communications
-- To process real-time signals
+- To run real-time, over-the-air experiments with live signals
 - To develop applications of deep learning in wireless domain
 
 !!! tip "Documentation"
-    Setup guides, the 15 lab experiments and troubleshooting are on the **[Deep Radio<sup>®</sup> Documentation](https://deepradio.basigwireless.com/)** site.
+    Setup guides, the 57 lab experiments and troubleshooting are on the **[Deep Radio<sup>®</sup> Documentation](https://deepradio.basigwireless.com/)** site.
 
 
 
@@ -85,10 +85,10 @@ Deep Radio<sup>®</sup> is an SDR based platform, designed:
 
   <tr>
     <td>Programming Language & Tools</td>
-    <td>Python, C, Deep Radio<sup>®</sup> Forge</td>
-    <td>Python, C, Deep Radio<sup>®</sup> Forge</td>
-    <td>Python, C, Deep Radio<sup>®</sup> Forge</td>
-    <td>Python, C, Deep Radio<sup>®</sup> Forge</td>
+    <td>Python, C, YESDR Studio</td>
+    <td>Python, C, YESDR Studio</td>
+    <td>Python, C, YESDR Studio</td>
+    <td>Python, C, YESDR Studio</td>
   </tr>
 </table>
 
@@ -100,21 +100,21 @@ Deep Radio<sup>®</sup> is an SDR based platform, designed:
 ---
 <h2 class="features">Sample Experiments</h2>
 
-- 2G, 3G, 4G Live Spectrum/Bands monitoring
-- Live monitoring of GSM and 4G LTE stations
-- Over-the-air transmission and reception using BPSK and QPSK Modems
-- Verification of AWGN and small-scale fading channel distributions
-- Verification of Autocorrelation Properties
-- In spectrum to capture and visualize GSM and LTE signals
-- OFDM Transmission and analysis
-- Processing GSM and LTE signals
-- Live AM and FM transmission and reception
-- Jammer for Cellular and WiFi Channels
-- Energy detection-based spectrum sensing
-- Spectrum analysis from 50 MHz to 6 GHz
-- ML based Spectrum activity Prediction
-- ML-DL based Modulation Classification(BPSK,QPSK,GMSK,16QAM,64QAM,etc.)
-- 5G Signal Generation and Transmission
+All experiments run in real time, over the air, between the Deep Radio<sup>®</sup> transmitter and receiver stations.
+
+- Live FM and AM transmission and reception
+- Spectrum monitoring and wideband scanning of the 2G, 4G, 5G and Wi-Fi bands
+- AWGN and small-scale fading channel models, verified over the air
+- Over-the-air BPSK, QPSK and 16- to 256-QAM links with BER measurement
+- Channel coding: convolutional, turbo, polar and LDPC codes
+- LoRa-style chirp spread spectrum and CDMA with four users on one channel
+- OFDM and OTFS links carrying text, colour images, live video and audio
+- Wireless sensing, Doppler radar and indoor positioning
+- GSM, LTE and 5G NR: live cell scanning, cell search and MIB decoding
+- 5G NR signal generation and transmission
+- Energy-detection spectrum sensing and wideband jamming in a shielded setup
+- ML/DL: spectrum activity prediction, modulation classification (BPSK, QPSK, GMSK, 16QAM, 64QAM, etc.), deep-learning OFDM receiver and autoencoder
+- Semantic communications: semantic image and video transmission, task-oriented video and semantic video calls
 
 ---
 <h2 class="features"> Over-the-Air Text Communication using 
