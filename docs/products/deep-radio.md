@@ -117,16 +117,6 @@ All experiments run in real time, over the air, between the Deep Radio<sup>®</s
 - Semantic communications: semantic image and video transmission, task-oriented video and semantic video calls
 
 ---
-<h2 class="features"> Over-the-Air Text Communication using 
-QPSK Modulation and Channel Coding</h2>
-![](images/qpsk_blockdiagram.png)
-
----
-## Demos:
-
-##### [Click here to view Modulation Classification Using Deep Radio<sup>®</sup>](deep_radio_phase2_training_pipeline.html)
----
-
 ## Product
 Click on images to view larger.
 
@@ -134,20 +124,6 @@ Click on images to view larger.
 ![Demo](images/deep-radio-unit.webp){data-caption="Deep Radio® radio unit"}
 ![Demo](images/deepradio1.jpeg){data-caption="Deep Radio® at KL University, Hyderabad"}
 ![Demo](images/deep-radio-spectrum.webp){data-caption="Deep Radio® station showing a live spectrum and waterfall at 955 MHz"}
-
----
-## Videos
-
-<div class="video-gallery">
-  <div class="video-container">
-    <iframe src="https://www.youtube.com/embed/9CAHiYudRog" allowfullscreen></iframe>
-  </div>
-  <div class="video-container">
-    <iframe src="https://www.youtube.com/embed/J-8PKwwRaDI" allowfullscreen></iframe>
-  </div>
-</div>
-
-
 
 <!-- ---
 
