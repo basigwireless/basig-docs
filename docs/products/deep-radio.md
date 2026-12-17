@@ -98,6 +98,11 @@ Deep Radio<sup>®</sup> is an SDR based platform, designed:
 ![](images/Deep%20Radio(3).png)
 
 ---
+<h2 class="features">Lab Book</h2>
+
+The experiments are written up in the book **[Deep Radio<sup>®</sup>: Hands-On Wireless AI](../press/deep-radio-hands-on.md)** (Chandhar Research Press, 2026, ISBN 978‑81‑982943‑0‑2): 57 experiments in 15 parts, from Introduction to Deep Radio<sup>®</sup> and YESDR Studio through signal fundamentals, channel modeling, analog and digital communications, OFDM and OTFS, radar and sensing, CDMA, GSM, LTE and 5G NR, cognitive radio, machine learning and deep learning, to semantic communications.
+
+---
 <h2 class="features">Sample Experiments</h2>
 
 All experiments run in real time, over the air, between the Deep Radio<sup>®</sup> transmitter and receiver stations.
