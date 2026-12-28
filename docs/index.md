@@ -86,8 +86,6 @@ hide:
 <div class="bw-grid bw-grid--cards" markdown>
 <a class="bw-card bw-reveal" href="products/5-nines-radio/"><span class="bw-card__icon">:material-radio-tower:</span><strong>5Nines Radio<sup>®</sup></strong><span class="bw-card__desc">End-to-end 4G/5G testbed for URLLC, eMBB and mMTC research.</span><span class="bw-card__more">View product :material-arrow-right:</span></a>
 
-<a class="bw-card bw-reveal" href="products/5Nines%20Core/"><span class="bw-card__icon">:material-server-network:</span><strong>5Nines Core</strong><span class="bw-card__desc">A high-reliability core network for 5G testbeds.</span><span class="bw-card__more">View product :material-arrow-right:</span></a>
-
 <a class="bw-card bw-reveal" href="products/deep-radio/"><span class="bw-card__icon">:material-brain:</span><strong>Deep Radio<sup>®</sup></strong><span class="bw-card__desc">Deep learning–enabled wireless testbed for AI-driven PHY and MAC research.</span><span class="bw-card__more">View product :material-arrow-right:</span></a>
 
 <a class="bw-card bw-reveal" href="products/loiter/"><span class="bw-card__icon">:material-quadcopter:</span><strong>Loiter<sup>®</sup></strong><span class="bw-card__desc">5G-enabled drone platform for UAV communications and edge-assisted autonomy.</span><span class="bw-card__more">View product :material-arrow-right:</span></a>
