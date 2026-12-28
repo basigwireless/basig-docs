@@ -88,17 +88,9 @@ hide:
 
 <a class="bw-card bw-reveal" href="products/5Nines%20Core/"><span class="bw-card__icon">:material-server-network:</span><strong>5Nines Core</strong><span class="bw-card__desc">A high-reliability core network for 5G testbeds.</span><span class="bw-card__more">View product :material-arrow-right:</span></a>
 
-<a class="bw-card bw-reveal" href="products/basig5g/"><span class="bw-card__icon">:material-language-python:</span><strong>BaSig5G</strong><span class="bw-card__desc">End-to-end 5G network software in Python.</span><span class="bw-card__more">View product :material-arrow-right:</span></a>
-
 <a class="bw-card bw-reveal" href="products/deep-radio/"><span class="bw-card__icon">:material-brain:</span><strong>Deep Radio<sup>®</sup></strong><span class="bw-card__desc">Deep learning–enabled wireless testbed for AI-driven PHY and MAC research.</span><span class="bw-card__more">View product :material-arrow-right:</span></a>
 
-<a class="bw-card bw-reveal" href="products/wi-guy/"><span class="bw-card__icon">:material-access-point-network:</span><strong>Wi-Guy<sup>®</sup></strong><span class="bw-card__desc">SDR platform for learning and experimenting with wireless fundamentals.</span><span class="bw-card__more">View product :material-arrow-right:</span></a>
-
 <a class="bw-card bw-reveal" href="products/loiter/"><span class="bw-card__icon">:material-quadcopter:</span><strong>Loiter<sup>®</sup></strong><span class="bw-card__desc">5G-enabled drone platform for UAV communications and edge-assisted autonomy.</span><span class="bw-card__more">View product :material-arrow-right:</span></a>
-
-<a class="bw-card bw-reveal" href="products/iot-security-testbed/"><span class="bw-card__icon">:material-shield-lock:</span><strong>IoT Security Testbed</strong><span class="bw-card__desc">Security, privacy and resilience analysis in IoT networks.</span><span class="bw-card__more">View product :material-arrow-right:</span></a>
-
-<a class="bw-card bw-reveal" href="products/5nr-nsmec/"><span class="bw-card__icon">:material-lan:</span><strong>5NR-NSMEC</strong><span class="bw-card__desc">5G network slicing and multi-access edge computing (MEC) emulator.</span><span class="bw-card__more">View product :material-arrow-right:</span></a>
 
 <a class="bw-card bw-reveal" href="products/5g-ev/"><span class="bw-card__icon">:material-car-electric:</span><strong>5G Enabled E-Vehicle</strong><span class="bw-card__desc">5G-integrated electric vehicle platform for V2X and smart mobility research.</span><span class="bw-card__more">View product :material-arrow-right:</span></a>
 
